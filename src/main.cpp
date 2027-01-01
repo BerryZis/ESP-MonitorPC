@@ -116,7 +116,7 @@ void setup() {
   tft.init(240, 320);
   tft.invertDisplay(false);   // init() turns inversion on, which this panel does not need
   tft.setSPISpeed(20000000);  // conservative for loose jumper wires
-  tft.setRotation(1);         // landscape
+  tft.setRotation(3);         // landscape, upside down to suit the case
   if (!gaugeCard.getBuffer() || !ramCard.getBuffer()) {
     showMessage("Out of memory");
     while (true) delay(1000);

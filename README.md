@@ -117,7 +117,7 @@ cpu%,cpuTempC,gpu%,gpuTempC,ram%
 | Screen frame | [case-bezel.stl](case/case-bezel.stl) | [compact-bezel.stl](case/compact/compact-bezel.stl) |
 
 - **Settings in the 3MF files:** 0.2 mm layers, 3 walls, and 30% infill for the frame or 20% for the body. The parts are designed to print without supports.
-- **Screen direction:** the screen's pins go on the left, seen from the front. If the picture is upside down, change `tft.setRotation(1)` to `tft.setRotation(3)` in `src/main.cpp` and flash again.
+- **Screen direction:** the screen's pins go on the left, seen from the front. If the picture is upside down, change `tft.setRotation(3)` to `tft.setRotation(1)` in `src/main.cpp` and flash again.
 - **Wires:** there is room for straight pins with 14 mm jumper plugs, but not for a breadboard. The compact version leaves about 6 mm for the wires to bend.
 - **Stability:** both cases are light and can tip if pushed at the top, the compact one more easily. Stick-on rubber feet help stop them sliding.
 
